@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "chapter": 11,
+  "checks": [
+    "native discovery and resource reads from two separate deployed MCP servers",
+    "actual service-scope rejection, malformed response and real slow-read timeout"
+  ],
+  "artifacts": {},
+  "recorded_at": "2026-10-22T12:46:05.428087+00:00",
+  "qualification": "Actual deterministic author-machine HTTP/MCP/PostgreSQL; not independent review or production qualification"
+}

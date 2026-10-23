@@ -1,0 +1,104 @@
+{
+  "number": 11,
+  "slug": "mcp-integration",
+  "title": "Two Servers, One Protocol",
+  "goal": "Discover and read actual course and practice MCP resources across isolated servers.",
+  "port": 8290,
+  "knowledge": {
+    "about": "Chapter 11: Two Servers, One Protocol. Discover and read actual course and practice MCP resources across isolated servers. Partial original CCNA v1.1 draft; independent review and production qualification remain open.",
+    "concept": "Discover and read actual course and practice MCP resources across isolated servers. Complete one task, change one input, explain one denied result.",
+    "architecture": "React -> typed API -> actual MCP ClientSession -> course resource server OR separate quiz-resource server -> original PostgreSQL-backed teaching data. Quiz service bearer and scope stay server-side.",
+    "patterns": "Native initialize, list_resources and read_resource. Validate only after SDK contexts close. Reject missing capability/scope, malformed JSON and expired deadlines.",
+    "formulas": "One bounded discovery/read session; fixture timeout 0.3 seconds versus an actual 3-second server delay. This is not a production latency SLO.",
+    "models": "Deterministic admission, calculation and source validation; no model call in this chapter lab. Azure remains opt-in for the separate comparison proposer, not an authorization or content-approval system.",
+    "code": "chapter_features.py contains the chapter contracts. capabilities.py supplies read-only implementations; resource_client.py and quiz_mcp.py show the native resource boundary. Each actual MCP server has its own module/container.",
+    "tools": "Python, FastAPI, Pydantic, SQLAlchemy, PostgreSQL, native MCP SDK, React, TypeScript, Vite, Docker Compose, pytest and Playwright. No unused LangGraph, LangChain, Temporal, embeddings or vector service is claimed for these labs.",
+    "glossary": "MCP: Model Context Protocol. Resource: URI-addressed data, distinct from a tool operation. Service capability: private credential authorizing this service interface, not learner identity. Scope: quiz:read permission. Deadline: bounded transport read."
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "question": "What is actually discovered here?",
+      "options": [
+        "Native MCP resources",
+        "A screenshot",
+        "A mock server",
+        "A certificate"
+      ],
+      "correct": 0,
+      "explanation": "Native MCP resources."
+    },
+    {
+      "id": "q2",
+      "question": "Where is quiz scope checked?",
+      "options": [
+        "Only in CSS",
+        "In the quiz MCP server",
+        "Only in the browser",
+        "Inside a source paragraph"
+      ],
+      "correct": 1,
+      "explanation": "In the quiz MCP server."
+    },
+    {
+      "id": "q3",
+      "question": "Is a service capability learner identity?",
+      "options": [
+        "Yes",
+        "Only when long",
+        "No",
+        "Only in Docker"
+      ],
+      "correct": 2,
+      "explanation": "No."
+    },
+    {
+      "id": "q4",
+      "question": "What should a malformed resource produce?",
+      "options": [
+        "A fabricated practice item",
+        "A provider fallback",
+        "A passed row",
+        "An explicit payload failure"
+      ],
+      "correct": 3,
+      "explanation": "An explicit payload failure."
+    },
+    {
+      "id": "q5",
+      "question": "What does the deadline fixture prove?",
+      "options": [
+        "All production outages are solved",
+        "The actual read is bounded",
+        "The learner is ready",
+        "The corpus is approved"
+      ],
+      "correct": 1,
+      "explanation": "The actual read is bounded."
+    },
+    {
+      "id": "q6",
+      "question": "Where is the service secret stored?",
+      "options": [
+        "In a query URL",
+        "In screenshots",
+        "Private environment outside Git and UI",
+        "In the corpus"
+      ],
+      "correct": 2,
+      "explanation": "Private environment outside Git and UI."
+    },
+    {
+      "id": "q7",
+      "question": "Are worked practice rationales a hidden exam bank?",
+      "options": [
+        "No, they are original draft teaching material",
+        "Yes",
+        "Only in MCP",
+        "Only when quoted"
+      ],
+      "correct": 0,
+      "explanation": "No, they are original draft teaching material."
+    }
+  ]
+}
