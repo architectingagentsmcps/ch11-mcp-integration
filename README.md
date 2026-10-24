@@ -44,6 +44,11 @@ volumes unless deliberately discarding this chapter's data.
 Follow [the chapter workshop and ADRs](docs/third-workshop.md), inspect
 [API contracts](docs/api.md) and [architecture](docs/architecture.md).
 
+Continue with the isolated [advanced MCP protocol walkthrough](advanced/README.md)
+for consent-aware sampling/elicitation, roots, progress/cancellation,
+subscriptions and actual multi-page discovery. It uses its own locked Python
+environment; the base application's MCP 1.9.0 dependency remains unchanged.
+
 ```bash
 python3 scripts/verify_runtime.py
 python3 scripts/verify_chapter.py

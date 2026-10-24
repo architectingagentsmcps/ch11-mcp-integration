@@ -1,0 +1,295 @@
+{
+  "protocol": "2025-06-18",
+  "sdk": "1.12.4",
+  "synthetic_consent": true,
+  "live_inference": false,
+  "discovery": {
+    "tools": {
+      "pages": 3,
+      "items": [
+        {
+          "name": "sample",
+          "description": "Synthetic sample; revision 0",
+          "inputSchema": {
+            "type": "object",
+            "properties": {},
+            "additionalProperties": false
+          }
+        },
+        {
+          "name": "elicit",
+          "description": "Synthetic elicit; revision 0",
+          "inputSchema": {
+            "type": "object",
+            "properties": {},
+            "additionalProperties": false
+          }
+        },
+        {
+          "name": "roots",
+          "description": "Synthetic roots; revision 0",
+          "inputSchema": {
+            "type": "object",
+            "properties": {},
+            "additionalProperties": false
+          }
+        },
+        {
+          "name": "work",
+          "description": "Synthetic work; revision 0",
+          "inputSchema": {
+            "type": "object",
+            "properties": {},
+            "additionalProperties": false
+          }
+        },
+        {
+          "name": "publish",
+          "description": "Synthetic publish; revision 0",
+          "inputSchema": {
+            "type": "object",
+            "properties": {},
+            "additionalProperties": false
+          }
+        },
+        {
+          "name": "state",
+          "description": "Synthetic state; revision 0",
+          "inputSchema": {
+            "type": "object",
+            "properties": {},
+            "additionalProperties": false
+          }
+        }
+      ]
+    },
+    "resources": {
+      "pages": 2,
+      "items": [
+        {
+          "name": "Lesson 0",
+          "uri": "lab://lessons/0",
+          "description": "Revision 0",
+          "mimeType": "text/plain"
+        },
+        {
+          "name": "Lesson 1",
+          "uri": "lab://lessons/1",
+          "description": "Revision 0",
+          "mimeType": "text/plain"
+        },
+        {
+          "name": "Lesson 2",
+          "uri": "lab://lessons/2",
+          "description": "Revision 0",
+          "mimeType": "text/plain"
+        }
+      ]
+    },
+    "prompts": {
+      "pages": 2,
+      "items": [
+        {
+          "name": "lesson-0",
+          "description": "Synthetic prompt 0; revision 0"
+        },
+        {
+          "name": "lesson-1",
+          "description": "Synthetic prompt 1; revision 0"
+        },
+        {
+          "name": "lesson-2",
+          "description": "Synthetic prompt 2; revision 0"
+        }
+      ]
+    }
+  },
+  "sample": {
+    "isError": false,
+    "output": {
+      "source": "local-fake-no-inference",
+      "text": "LOCAL FAKE: this synthetic lesson demonstrates bounded MCP callbacks."
+    }
+  },
+  "elicit": {
+    "isError": false,
+    "output": {
+      "synthetic_level": "advanced"
+    }
+  },
+  "roots": {
+    "isError": false,
+    "output": {
+      "roots": [
+        "file:///__mcp_synthetic_not_a_grant__/"
+      ],
+      "filesystem_access": false
+    }
+  },
+  "cancellation": {
+    "progress": [
+      1.0
+    ],
+    "active": 0,
+    "cancelled": 1
+  },
+  "resource_updates": 1,
+  "notifications": [
+    {
+      "method": "notifications/progress",
+      "params": {
+        "progressToken": 11,
+        "progress": 1.0,
+        "total": 8.0,
+        "message": "Synthetic step"
+      },
+      "jsonrpc": "2.0"
+    },
+    {
+      "method": "notifications/resources/updated",
+      "params": {
+        "uri": "lab://lessons/0"
+      },
+      "jsonrpc": "2.0"
+    },
+    {
+      "method": "notifications/resources/list_changed",
+      "jsonrpc": "2.0"
+    },
+    {
+      "method": "notifications/tools/list_changed",
+      "jsonrpc": "2.0"
+    },
+    {
+      "method": "notifications/prompts/list_changed",
+      "jsonrpc": "2.0"
+    },
+    {
+      "method": "notifications/resources/list_changed",
+      "jsonrpc": "2.0"
+    },
+    {
+      "method": "notifications/tools/list_changed",
+      "jsonrpc": "2.0"
+    },
+    {
+      "method": "notifications/prompts/list_changed",
+      "jsonrpc": "2.0"
+    }
+  ],
+  "rediscovery": {
+    "tools": {
+      "pages": 3,
+      "items": [
+        {
+          "name": "sample",
+          "description": "Synthetic sample; revision 2",
+          "inputSchema": {
+            "type": "object",
+            "properties": {},
+            "additionalProperties": false
+          }
+        },
+        {
+          "name": "elicit",
+          "description": "Synthetic elicit; revision 2",
+          "inputSchema": {
+            "type": "object",
+            "properties": {},
+            "additionalProperties": false
+          }
+        },
+        {
+          "name": "roots",
+          "description": "Synthetic roots; revision 2",
+          "inputSchema": {
+            "type": "object",
+            "properties": {},
+            "additionalProperties": false
+          }
+        },
+        {
+          "name": "work",
+          "description": "Synthetic work; revision 2",
+          "inputSchema": {
+            "type": "object",
+            "properties": {},
+            "additionalProperties": false
+          }
+        },
+        {
+          "name": "publish",
+          "description": "Synthetic publish; revision 2",
+          "inputSchema": {
+            "type": "object",
+            "properties": {},
+            "additionalProperties": false
+          }
+        },
+        {
+          "name": "state",
+          "description": "Synthetic state; revision 2",
+          "inputSchema": {
+            "type": "object",
+            "properties": {},
+            "additionalProperties": false
+          }
+        }
+      ]
+    },
+    "resources": {
+      "pages": 2,
+      "items": [
+        {
+          "name": "Lesson 0",
+          "uri": "lab://lessons/0",
+          "description": "Revision 2",
+          "mimeType": "text/plain"
+        },
+        {
+          "name": "Lesson 1",
+          "uri": "lab://lessons/1",
+          "description": "Revision 2",
+          "mimeType": "text/plain"
+        },
+        {
+          "name": "Lesson 2",
+          "uri": "lab://lessons/2",
+          "description": "Revision 2",
+          "mimeType": "text/plain"
+        }
+      ]
+    },
+    "prompts": {
+      "pages": 2,
+      "items": [
+        {
+          "name": "lesson-0",
+          "description": "Synthetic prompt 0; revision 2"
+        },
+        {
+          "name": "lesson-1",
+          "description": "Synthetic prompt 1; revision 2"
+        },
+        {
+          "name": "lesson-2",
+          "description": "Synthetic prompt 2; revision 2"
+        }
+      ]
+    }
+  },
+  "state": {
+    "revision": 2,
+    "subscriptions": [],
+    "active": 0,
+    "completed": 0,
+    "cancelled": 1,
+    "roots_changes": 0,
+    "pid": 57459
+  },
+  "callback_events": [
+    "sampling",
+    "elicitation",
+    "roots"
+  ]
+}

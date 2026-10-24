@@ -1,0 +1,224 @@
+{
+  "status": "passed",
+  "observed_at_utc": "2026-10-24T07:48:00.953097+00:00",
+  "python": "3.12.12 (main, Jan 14 2026, 23:36:32) [Clang 21.1.4 ]",
+  "executable": "/Users/rchencha/.copilot/session-state/e699ae38-3ffe-4fe6-bbc5-421e0ffb1c7c/files/advanced-mcp-py312/bin/python",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "sdk": {
+    "distribution": "mcp",
+    "version": "1.12.4",
+    "installed_signatures": {
+      "ClientSession.__init__": "(self, read_stream: anyio.streams.memory.MemoryObjectReceiveStream[mcp.shared.message.SessionMessage | Exception], write_stream: anyio.streams.memory.MemoryObjectSendStream[mcp.shared.message.SessionMessage], read_timeout_seconds: datetime.timedelta | None = None, sampling_callback: mcp.client.session.SamplingFnT | None = None, elicitation_callback: mcp.client.session.ElicitationFnT | None = None, list_roots_callback: mcp.client.session.ListRootsFnT | None = None, logging_callback: mcp.client.session.LoggingFnT | None = None, message_handler: mcp.client.session.MessageHandlerFnT | None = None, client_info: mcp.types.Implementation | None = None) -> None",
+      "ClientSession.call_tool": "(self, name: str, arguments: dict[str, typing.Any] | None = None, read_timeout_seconds: datetime.timedelta | None = None, progress_callback: mcp.shared.session.ProgressFnT | None = None) -> mcp.types.CallToolResult",
+      "ClientSession.list_tools": "(self, cursor: str | None = None) -> mcp.types.ListToolsResult",
+      "ClientSession.list_resources": "(self, cursor: str | None = None) -> mcp.types.ListResourcesResult",
+      "ClientSession.list_prompts": "(self, cursor: str | None = None) -> mcp.types.ListPromptsResult",
+      "ClientSession.subscribe_resource": "(self, uri: pydantic.networks.AnyUrl) -> mcp.types.EmptyResult",
+      "ClientSession.unsubscribe_resource": "(self, uri: pydantic.networks.AnyUrl) -> mcp.types.EmptyResult",
+      "ServerSession.create_message": "(self, messages: list[mcp.types.SamplingMessage], *, max_tokens: int, system_prompt: str | None = None, include_context: Optional[Literal['none', 'thisServer', 'allServers']] = None, temperature: float | None = None, stop_sequences: list[str] | None = None, metadata: dict[str, typing.Any] | None = None, model_preferences: mcp.types.ModelPreferences | None = None, related_request_id: Union[Annotated[int, FieldInfo(annotation=NoneType, required=True, metadata=[Strict(strict=True)])], str, NoneType] = None) -> mcp.types.CreateMessageResult",
+      "ServerSession.elicit": "(self, message: str, requestedSchema: dict[str, typing.Any], related_request_id: Union[Annotated[int, FieldInfo(annotation=NoneType, required=True, metadata=[Strict(strict=True)])], str, NoneType] = None) -> mcp.types.ElicitResult",
+      "ServerSession.list_roots": "(self) -> mcp.types.ListRootsResult",
+      "ServerSession.send_progress_notification": "(self, progress_token: str | int, progress: float, total: float | None = None, message: str | None = None, related_request_id: str | None = None) -> None",
+      "ServerSession.send_resource_updated": "(self, uri: pydantic.networks.AnyUrl) -> None",
+      "Server.subscribe_resource": "(self)",
+      "Server.unsubscribe_resource": "(self)"
+    }
+  },
+  "commands": [
+    {
+      "argv": [
+        "/Users/rchencha/.copilot/session-state/e699ae38-3ffe-4fe6-bbc5-421e0ffb1c7c/files/advanced-mcp-py312/bin/python",
+        "-m",
+        "pip",
+        "check"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "stdout": "No broken requirements found.\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/Users/rchencha/.copilot/session-state/e699ae38-3ffe-4fe6-bbc5-421e0ffb1c7c/files/advanced-mcp-py312/bin/python",
+        "-m",
+        "pip",
+        "freeze"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "stdout": "annotated-types==0.8.0\nanyio==4.15.1\nattrs==26.1.0\ncertifi==2026.10.23\nclick==8.5.0\nh11==0.16.0\nhttpcore==1.0.9\nhttpx==0.28.1\nhttpx-sse==0.4.3\nidna==3.20\niniconfig==2.3.1\njsonschema==4.26.0\njsonschema-specifications==2025.9.1\nmcp==1.12.4\npackaging==26.3\npluggy==1.7.0\npydantic==2.11.7\npydantic-settings==2.16.1\npydantic_core==2.33.2\npytest==8.3.5\npython-dotenv==1.2.4\npython-multipart==0.0.32\nreferencing==0.37.0\nrpds-py==2026.9.1\nsse-starlette==3.5.0\nstarlette==1.9.0\ntyping-inspection==0.4.4\ntyping_extensions==4.16.0\nuvicorn==0.54.0\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/Users/rchencha/.copilot/session-state/e699ae38-3ffe-4fe6-bbc5-421e0ffb1c7c/files/advanced-mcp-py312/bin/python",
+        "-m",
+        "advanced.client"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "stdout": "{\n  \"protocol\": \"2025-06-18\",\n  \"sdk\": \"1.12.4\",\n  \"synthetic_consent\": false,\n  \"live_inference\": false,\n  \"discovery\": {\n    \"tools\": {\n      \"pages\": 3,\n      \"items\": [\n        {\n          \"name\": \"sample\",\n          \"description\": \"Synthetic sample; revision 0\",\n          \"inputSchema\": {\n            \"type\": \"object\",\n            \"properties\": {},\n            \"additionalProperties\": false\n          }\n        },\n        {\n          \"name\": \"elicit\",\n          \"description\": \"Synthetic elicit; revision 0\",\n          \"inputSchema\": {\n            \"type\": \"object\",\n            \"properties\": {},\n            \"additionalProperties\": false\n          }\n        },\n        {\n          \"name\": \"roots\",\n          \"description\": \"Synthetic roots; revision 0\",\n          \"inputSchema\": {\n            \"type\": \"object\",\n            \"properties\": {},\n            \"additionalProperties\": false\n          }\n        },\n        {\n          \"name\": \"work\",\n          \"description\": \"Synthetic work; revision 0\",\n          \"inputSchema\": {\n            \"type\": \"object\",\n            \"properties\": {},\n            \"additionalProperties\": false\n          }\n        },\n        {\n          \"name\": \"publish\",\n          \"description\": \"Synthetic publish; revision 0\",\n          \"inputSchema\": {\n            \"type\": \"object\",\n            \"properties\": {},\n            \"additionalProperties\": false\n          }\n        },\n        {\n          \"name\": \"state\",\n          \"description\": \"Synthetic state; revision 0\",\n          \"inputSchema\": {\n            \"type\": \"object\",\n            \"properties\": {},\n            \"additionalProperties\": false\n          }\n        }\n      ]\n    },\n    \"resources\": {\n      \"pages\": 2,\n      \"items\": [\n        {\n          \"name\": \"Lesson 0\",\n          \"uri\": \"lab://lessons/0\",\n          \"description\": \"Revision 0\",\n          \"mimeType\": \"text/plain\"\n        },\n        {\n          \"name\": \"Lesson 1\",\n          \"uri\": \"lab://lessons/1\",\n          \"description\": \"Revision 0\",\n          \"mimeType\": \"text/plain\"\n        },\n        {\n          \"name\": \"Lesson 2\",\n          \"uri\": \"lab://lessons/2\",\n          \"description\": \"Revision 0\",\n          \"mimeType\": \"text/plain\"\n        }\n      ]\n    },\n    \"prompts\": {\n      \"pages\": 2,\n      \"items\": [\n        {\n          \"name\": \"lesson-0\",\n          \"description\": \"Synthetic prompt 0; revision 0\"\n        },\n        {\n          \"name\": \"lesson-1\",\n          \"description\": \"Synthetic prompt 1; revision 0\"\n        },\n        {\n          \"name\": \"lesson-2\",\n          \"description\": \"Synthetic prompt 2; revision 0\"\n        }\n      ]\n    }\n  },\n  \"sample\": {\n    \"isError\": true,\n    \"output\": \"sampling denied: explicit synthetic consent required\"\n  },\n  \"elicit\": {\n    \"isError\": true,\n    \"output\": \"elicitation decline; no selection applied\"\n  },\n  \"roots\": {\n    \"isError\": false,\n    \"output\": {\n      \"roots\": [],\n      \"filesystem_access\": false\n    }\n  },\n  \"cancellation\": {\n    \"progress\": [\n      1.0\n    ],\n    \"active\": 0,\n    \"cancelled\": 1\n  },\n  \"resource_updates\": 1,\n  \"notifications\": [\n    {\n      \"method\": \"notifications/progress\",\n      \"params\": {\n        \"progressToken\": 11,\n        \"progress\": 1.0,\n        \"total\": 8.0,\n        \"message\": \"Synthetic step\"\n      },\n      \"jsonrpc\": \"2.0\"\n    },\n    {\n      \"method\": \"notifications/resources/updated\",\n      \"params\": {\n        \"uri\": \"lab://lessons/0\"\n      },\n      \"jsonrpc\": \"2.0\"\n    },\n    {\n      \"method\": \"notifications/resources/list_changed\",\n      \"jsonrpc\": \"2.0\"\n    },\n    {\n      \"method\": \"notifications/tools/list_changed\",\n      \"jsonrpc\": \"2.0\"\n    },\n    {\n      \"method\": \"notifications/prompts/list_changed\",\n      \"jsonrpc\": \"2.0\"\n    },\n    {\n      \"method\": \"notifications/resources/list_changed\",\n      \"jsonrpc\": \"2.0\"\n    },\n    {\n      \"method\": \"notifications/tools/list_changed\",\n      \"jsonrpc\": \"2.0\"\n    },\n    {\n      \"method\": \"notifications/prompts/list_changed\",\n      \"jsonrpc\": \"2.0\"\n    }\n  ],\n  \"rediscovery\": {\n    \"tools\": {\n      \"pages\": 3,\n      \"items\": [\n        {\n          \"name\": \"sample\",\n          \"description\": \"Synthetic sample; revision 2\",\n          \"inputSchema\": {\n            \"type\": \"object\",\n            \"properties\": {},\n            \"additionalProperties\": false\n          }\n        },\n        {\n          \"name\": \"elicit\",\n          \"description\": \"Synthetic elicit; revision 2\",\n          \"inputSchema\": {\n            \"type\": \"object\",\n            \"properties\": {},\n            \"additionalProperties\": false\n          }\n        },\n        {\n          \"name\": \"roots\",\n          \"description\": \"Synthetic roots; revision 2\",\n          \"inputSchema\": {\n            \"type\": \"object\",\n            \"properties\": {},\n            \"additionalProperties\": false\n          }\n        },\n        {\n          \"name\": \"work\",\n          \"description\": \"Synthetic work; revision 2\",\n          \"inputSchema\": {\n            \"type\": \"object\",\n            \"properties\": {},\n            \"additionalProperties\": false\n          }\n        },\n        {\n          \"name\": \"publish\",\n          \"description\": \"Synthetic publish; revision 2\",\n          \"inputSchema\": {\n            \"type\": \"object\",\n            \"properties\": {},\n            \"additionalProperties\": false\n          }\n        },\n        {\n          \"name\": \"state\",\n          \"description\": \"Synthetic state; revision 2\",\n          \"inputSchema\": {\n            \"type\": \"object\",\n            \"properties\": {},\n            \"additionalProperties\": false\n          }\n        }\n      ]\n    },\n    \"resources\": {\n      \"pages\": 2,\n      \"items\": [\n        {\n          \"name\": \"Lesson 0\",\n          \"uri\": \"lab://lessons/0\",\n          \"description\": \"Revision 2\",\n          \"mimeType\": \"text/plain\"\n        },\n        {\n          \"name\": \"Lesson 1\",\n          \"uri\": \"lab://lessons/1\",\n          \"description\": \"Revision 2\",\n          \"mimeType\": \"text/plain\"\n        },\n        {\n          \"name\": \"Lesson 2\",\n          \"uri\": \"lab://lessons/2\",\n          \"description\": \"Revision 2\",\n          \"mimeType\": \"text/plain\"\n        }\n      ]\n    },\n    \"prompts\": {\n      \"pages\": 2,\n      \"items\": [\n        {\n          \"name\": \"lesson-0\",\n          \"description\": \"Synthetic prompt 0; revision 2\"\n        },\n        {\n          \"name\": \"lesson-1\",\n          \"description\": \"Synthetic prompt 1; revision 2\"\n        },\n        {\n          \"name\": \"lesson-2\",\n          \"description\": \"Synthetic prompt 2; revision 2\"\n        }\n      ]\n    }\n  },\n  \"state\": {\n    \"revision\": 2,\n    \"subscriptions\": [],\n    \"active\": 0,\n    \"completed\": 0,\n    \"cancelled\": 1,\n    \"roots_changes\": 0,\n    \"pid\": 57455\n  },\n  \"callback_events\": [\n    \"sampling\",\n    \"elicitation\",\n    \"roots\"\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/Users/rchencha/.copilot/session-state/e699ae38-3ffe-4fe6-bbc5-421e0ffb1c7c/files/advanced-mcp-py312/bin/python",
+        "-m",
+        "advanced.client",
+        "--synthetic-consent"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "stdout": "{\n  \"protocol\": \"2025-06-18\",\n  \"sdk\": \"1.12.4\",\n  \"synthetic_consent\": true,\n  \"live_inference\": false,\n  \"discovery\": {\n    \"tools\": {\n      \"pages\": 3,\n      \"items\": [\n        {\n          \"name\": \"sample\",\n          \"description\": \"Synthetic sample; revision 0\",\n          \"inputSchema\": {\n            \"type\": \"object\",\n            \"properties\": {},\n            \"additionalProperties\": false\n          }\n        },\n        {\n          \"name\": \"elicit\",\n          \"description\": \"Synthetic elicit; revision 0\",\n          \"inputSchema\": {\n            \"type\": \"object\",\n            \"properties\": {},\n            \"additionalProperties\": false\n          }\n        },\n        {\n          \"name\": \"roots\",\n          \"description\": \"Synthetic roots; revision 0\",\n          \"inputSchema\": {\n            \"type\": \"object\",\n            \"properties\": {},\n            \"additionalProperties\": false\n          }\n        },\n        {\n          \"name\": \"work\",\n          \"description\": \"Synthetic work; revision 0\",\n          \"inputSchema\": {\n            \"type\": \"object\",\n            \"properties\": {},\n            \"additionalProperties\": false\n          }\n        },\n        {\n          \"name\": \"publish\",\n          \"description\": \"Synthetic publish; revision 0\",\n          \"inputSchema\": {\n            \"type\": \"object\",\n            \"properties\": {},\n            \"additionalProperties\": false\n          }\n        },\n        {\n          \"name\": \"state\",\n          \"description\": \"Synthetic state; revision 0\",\n          \"inputSchema\": {\n            \"type\": \"object\",\n            \"properties\": {},\n            \"additionalProperties\": false\n          }\n        }\n      ]\n    },\n    \"resources\": {\n      \"pages\": 2,\n      \"items\": [\n        {\n          \"name\": \"Lesson 0\",\n          \"uri\": \"lab://lessons/0\",\n          \"description\": \"Revision 0\",\n          \"mimeType\": \"text/plain\"\n        },\n        {\n          \"name\": \"Lesson 1\",\n          \"uri\": \"lab://lessons/1\",\n          \"description\": \"Revision 0\",\n          \"mimeType\": \"text/plain\"\n        },\n        {\n          \"name\": \"Lesson 2\",\n          \"uri\": \"lab://lessons/2\",\n          \"description\": \"Revision 0\",\n          \"mimeType\": \"text/plain\"\n        }\n      ]\n    },\n    \"prompts\": {\n      \"pages\": 2,\n      \"items\": [\n        {\n          \"name\": \"lesson-0\",\n          \"description\": \"Synthetic prompt 0; revision 0\"\n        },\n        {\n          \"name\": \"lesson-1\",\n          \"description\": \"Synthetic prompt 1; revision 0\"\n        },\n        {\n          \"name\": \"lesson-2\",\n          \"description\": \"Synthetic prompt 2; revision 0\"\n        }\n      ]\n    }\n  },\n  \"sample\": {\n    \"isError\": false,\n    \"output\": {\n      \"source\": \"local-fake-no-inference\",\n      \"text\": \"LOCAL FAKE: this synthetic lesson demonstrates bounded MCP callbacks.\"\n    }\n  },\n  \"elicit\": {\n    \"isError\": false,\n    \"output\": {\n      \"synthetic_level\": \"advanced\"\n    }\n  },\n  \"roots\": {\n    \"isError\": false,\n    \"output\": {\n      \"roots\": [\n        \"file:///__mcp_synthetic_not_a_grant__/\"\n      ],\n      \"filesystem_access\": false\n    }\n  },\n  \"cancellation\": {\n    \"progress\": [\n      1.0\n    ],\n    \"active\": 0,\n    \"cancelled\": 1\n  },\n  \"resource_updates\": 1,\n  \"notifications\": [\n    {\n      \"method\": \"notifications/progress\",\n      \"params\": {\n        \"progressToken\": 11,\n        \"progress\": 1.0,\n        \"total\": 8.0,\n        \"message\": \"Synthetic step\"\n      },\n      \"jsonrpc\": \"2.0\"\n    },\n    {\n      \"method\": \"notifications/resources/updated\",\n      \"params\": {\n        \"uri\": \"lab://lessons/0\"\n      },\n      \"jsonrpc\": \"2.0\"\n    },\n    {\n      \"method\": \"notifications/resources/list_changed\",\n      \"jsonrpc\": \"2.0\"\n    },\n    {\n      \"method\": \"notifications/tools/list_changed\",\n      \"jsonrpc\": \"2.0\"\n    },\n    {\n      \"method\": \"notifications/prompts/list_changed\",\n      \"jsonrpc\": \"2.0\"\n    },\n    {\n      \"method\": \"notifications/resources/list_changed\",\n      \"jsonrpc\": \"2.0\"\n    },\n    {\n      \"method\": \"notifications/tools/list_changed\",\n      \"jsonrpc\": \"2.0\"\n    },\n    {\n      \"method\": \"notifications/prompts/list_changed\",\n      \"jsonrpc\": \"2.0\"\n    }\n  ],\n  \"rediscovery\": {\n    \"tools\": {\n      \"pages\": 3,\n      \"items\": [\n        {\n          \"name\": \"sample\",\n          \"description\": \"Synthetic sample; revision 2\",\n          \"inputSchema\": {\n            \"type\": \"object\",\n            \"properties\": {},\n            \"additionalProperties\": false\n          }\n        },\n        {\n          \"name\": \"elicit\",\n          \"description\": \"Synthetic elicit; revision 2\",\n          \"inputSchema\": {\n            \"type\": \"object\",\n            \"properties\": {},\n            \"additionalProperties\": false\n          }\n        },\n        {\n          \"name\": \"roots\",\n          \"description\": \"Synthetic roots; revision 2\",\n          \"inputSchema\": {\n            \"type\": \"object\",\n            \"properties\": {},\n            \"additionalProperties\": false\n          }\n        },\n        {\n          \"name\": \"work\",\n          \"description\": \"Synthetic work; revision 2\",\n          \"inputSchema\": {\n            \"type\": \"object\",\n            \"properties\": {},\n            \"additionalProperties\": false\n          }\n        },\n        {\n          \"name\": \"publish\",\n          \"description\": \"Synthetic publish; revision 2\",\n          \"inputSchema\": {\n            \"type\": \"object\",\n            \"properties\": {},\n            \"additionalProperties\": false\n          }\n        },\n        {\n          \"name\": \"state\",\n          \"description\": \"Synthetic state; revision 2\",\n          \"inputSchema\": {\n            \"type\": \"object\",\n            \"properties\": {},\n            \"additionalProperties\": false\n          }\n        }\n      ]\n    },\n    \"resources\": {\n      \"pages\": 2,\n      \"items\": [\n        {\n          \"name\": \"Lesson 0\",\n          \"uri\": \"lab://lessons/0\",\n          \"description\": \"Revision 2\",\n          \"mimeType\": \"text/plain\"\n        },\n        {\n          \"name\": \"Lesson 1\",\n          \"uri\": \"lab://lessons/1\",\n          \"description\": \"Revision 2\",\n          \"mimeType\": \"text/plain\"\n        },\n        {\n          \"name\": \"Lesson 2\",\n          \"uri\": \"lab://lessons/2\",\n          \"description\": \"Revision 2\",\n          \"mimeType\": \"text/plain\"\n        }\n      ]\n    },\n    \"prompts\": {\n      \"pages\": 2,\n      \"items\": [\n        {\n          \"name\": \"lesson-0\",\n          \"description\": \"Synthetic prompt 0; revision 2\"\n        },\n        {\n          \"name\": \"lesson-1\",\n          \"description\": \"Synthetic prompt 1; revision 2\"\n        },\n        {\n          \"name\": \"lesson-2\",\n          \"description\": \"Synthetic prompt 2; revision 2\"\n        }\n      ]\n    }\n  },\n  \"state\": {\n    \"revision\": 2,\n    \"subscriptions\": [],\n    \"active\": 0,\n    \"completed\": 0,\n    \"cancelled\": 1,\n    \"roots_changes\": 0,\n    \"pid\": 57459\n  },\n  \"callback_events\": [\n    \"sampling\",\n    \"elicitation\",\n    \"roots\"\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/Users/rchencha/.copilot/session-state/e699ae38-3ffe-4fe6-bbc5-421e0ffb1c7c/files/advanced-mcp-py312/bin/python",
+        "-m",
+        "pytest",
+        "-q",
+        "-p",
+        "no:cacheprovider",
+        "advanced/tests",
+        "--junitxml=advanced/evidence/pytest.xml"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "stdout": "...............................................                          [100%]\n- generated xml file: /Users/rchencha/Box Sync/Courses/Python/Sessions/56 GenAI/44.books/8.Architecting Intelligent Agents/architecting_intelligent_agents_800_page_prd_package/prds/chapter-repositories/ch11-mcp-integration/advanced/evidence/pytest.xml -\n47 passed in 14.48s\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/Users/rchencha/.copilot/session-state/e699ae38-3ffe-4fe6-bbc5-421e0ffb1c7c/files/workbench-release-py312/bin/python",
+        "-c",
+        "from importlib.metadata import version; print(version('mcp'))"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "stdout": "1.9.0\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/Users/rchencha/.copilot/session-state/e699ae38-3ffe-4fe6-bbc5-421e0ffb1c7c/files/workbench-release-py312/bin/python",
+        "-m",
+        "pytest",
+        "-q",
+        "-rs",
+        "-p",
+        "no:cacheprovider",
+        "tests",
+        "--junitxml=advanced/evidence/base-pytest.xml"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "stdout": ".ss...ss........................................                         [100%]\n=============================== warnings summary ===============================\n../../../../../../../../../../../.copilot/session-state/e699ae38-3ffe-4fe6-bbc5-421e0ffb1c7c/files/workbench-release-py312/lib/python3.12/site-packages/starlette/testclient.py:37\n  /Users/rchencha/.copilot/session-state/e699ae38-3ffe-4fe6-bbc5-421e0ffb1c7c/files/workbench-release-py312/lib/python3.12/site-packages/starlette/testclient.py:37: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.\n    _PortalFactoryType = typing.Callable[[], typing.ContextManager[anyio.abc.BlockingPortal]]\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n- generated xml file: /Users/rchencha/Box Sync/Courses/Python/Sessions/56 GenAI/44.books/8.Architecting Intelligent Agents/architecting_intelligent_agents_800_page_prd_package/prds/chapter-repositories/ch11-mcp-integration/advanced/evidence/base-pytest.xml -\n=========================== short test summary info ============================\nSKIPPED [1] tests/test_chapter.py:76: Registry chapter\nSKIPPED [1] tests/test_chapter.py:93: Registry chapter\nSKIPPED [1] tests/test_chapter.py:181: Context chapter\nSKIPPED [1] tests/test_chapter.py:197: Context chapter\n44 passed, 4 skipped, 1 warning in 0.86s\n",
+      "stderr": ""
+    }
+  ],
+  "scenarios": {
+    "default-deny": {
+      "protocol": "2025-06-18",
+      "synthetic_consent": false,
+      "sample_is_error": true,
+      "elicit_is_error": true,
+      "roots": {
+        "roots": [],
+        "filesystem_access": false
+      },
+      "discovery_pages": {
+        "tools": 3,
+        "resources": 2,
+        "prompts": 2
+      },
+      "cancelled": 1,
+      "resource_updates": 1,
+      "live_inference": false
+    },
+    "synthetic-approval": {
+      "protocol": "2025-06-18",
+      "synthetic_consent": true,
+      "sample_is_error": false,
+      "elicit_is_error": false,
+      "roots": {
+        "roots": [
+          "file:///__mcp_synthetic_not_a_grant__/"
+        ],
+        "filesystem_access": false
+      },
+      "discovery_pages": {
+        "tools": 3,
+        "resources": 2,
+        "prompts": 2
+      },
+      "cancelled": 1,
+      "resource_updates": 1,
+      "live_inference": false
+    }
+  },
+  "protocol": "2025-06-18",
+  "tests": {
+    "total": 47,
+    "passed": 47,
+    "failed": 0,
+    "skipped": 0
+  },
+  "base_regression": {
+    "sdk": "1.9.0",
+    "tests": {
+      "total": 48,
+      "passed": 44,
+      "failed": 0,
+      "skipped": 4
+    },
+    "skip_reasons": [
+      {
+        "test": "test_registry_admits_all_four_and_validates_outputs",
+        "reason": "Registry chapter"
+      },
+      {
+        "test": "test_registry_denies_without_dispatch_and_detects_drift",
+        "reason": "Registry chapter"
+      },
+      {
+        "test": "test_context_exact_threshold_and_all_objectives",
+        "reason": "Context chapter"
+      },
+      {
+        "test": "test_context_rejects_before_emitting_data",
+        "reason": "Context chapter"
+      }
+    ],
+    "note": "Pre-existing chapter-not-applicable skips are separate from the zero-skip advanced suite"
+  },
+  "source_files": {
+    "README.md": "847fcd1fae639ffc7fb2097ab8d697126997be0f4120162e79c3f127b72adfa0",
+    "advanced/README.md": "398a4bfc3a6d7fc5e9d2aba6b53d529252d54ac24cce439673ec1fe2a988a6c9",
+    "advanced/__init__.py": "b97e2627e2f268fe30eaa50b0e3898835a949205313a459c4a5b5b21f8ad5be9",
+    "advanced/client.py": "68a35b2c9db79b79c344db4d5659d08d0bf878ea3c60f4bd9eb1a64a44a6f550",
+    "advanced/common.py": "9c27a3cf359f88d2f9b9b85b1a789ba7bc4981dd9faf85f5bb9ba3ec35f23775",
+    "advanced/policy.py": "6d76385411b936424fad7d52f64dad7dbd136cdb2e3063c2e93fe5a422e6ac8f",
+    "advanced/requirements.lock": "3fb2b1eaa493e4d1c6d11d46294190f7d38907d189555ade5076146977d5c6f1",
+    "advanced/requirements.txt": "b59d6cc132f13d475bf57f0bd48be34dc4d03674edaab8701d9c29e57c6520fc",
+    "advanced/server.py": "7bccb9c33740739b14940d601659a905b340afe76aef7d2cc93adfa001755cd5",
+    "advanced/tests/test_advanced.py": "2f8eedd48d99c5c3b43c2310d815bd10bc11e4be644d588d847eeca5110e03dc",
+    "advanced/verify.py": "0c157e09650b555d2b6562cb44c3c9bbb242cb91cb990d7fc82f2227ad0b2aa4",
+    "pytest.ini": "6c6ccf864e8f2d2e0223ee8e39bfde660c12435aa37d81e2b14000a6bee15003",
+    "requirements.lock": "f47b2fcb6aec45e537f4b54ff1dc392140fe385876f34a1763b63c53704b52f5",
+    "requirements.txt": "dee98490d59693cb0d35becdcda5d52594887df0ab82ddf5ec0cae3719996fcd"
+  },
+  "evidence_files": {
+    "advanced/evidence/base-pytest.xml": "e3af3284ca0c04753bdebf875b37f47c0acad8655426d446229699b061679599",
+    "advanced/evidence/default-deny.json": "cb685fa091c852e18d21950a2b00a8cf8f0a5bc747f548f0937728961394c061",
+    "advanced/evidence/pytest.xml": "d5854f0707143205bfeb6bab7aa229935cf6b353c294e6ebc718190b3a6638b5",
+    "advanced/evidence/synthetic-approval.json": "b584d05d3dfe54394e5a6abb9091b0e659f525edc2a22f438a2ad817cfaae71c"
+  },
+  "limits": [
+    "Local synthetic fake sampling; no live inference, network or filesystem grants",
+    "Single stdio session; in-memory state; no production consent UI or authorization",
+    "Cancellation ID adapter uses pinned SDK private _request_id without concurrent request starts",
+    "Hostile pagination guard fixtures are local; cursor and scenario tests use real stdio",
+    "Version lock and SHA256 drift binding are not dependency authenticity guarantees"
+  ]
+}
